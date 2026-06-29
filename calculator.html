@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+           
+            align-items: center;
+            justify-content: center;
+           
+        }
+        div{
+            display: flex;
+            flex-direction: column;
+            color:white;
+            background-color: black;
+            box-shadow: 2px 2px 2px grey;
+            border-radius: 10px;
+            width: 400px;height: 400px;
+            gap:20px;
+            align-items: center;
+            margin: 50px;
+            overflow: hidden;
+            justify-content: center;
+            align-items: center;
+        }
+        button{
+            color:black;
+            background-color: white;
+            width: 70%;
+            height: 20px;
+            border: none;
+            border-radius: 10px;
+           
+        }
+        input{
+            width: 70%;
+            height: 20px;
+            border-radius: 10px;
+
+        }
+        .cls{
+            letter-spacing: 20px;
+            font: weight 800;
+        }
+        .res{
+            font-weight: 900;
+        }
+        strong{
+        transition: all;
+        transition-duration: 1s;
+        transform:  translatey(20px);
+        opacity: 0;
+        }
+        div:hover strong{
+            transform: translatey(0px);
+            opacity: 1;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+    <label class="cls" for="">NUMBER 1</label>
+     
+    <input  type="number" id="one">
+    
+    <label class="cls" for="">NUMBER 2</label>
+    
+    <input type="number" id="two">
+   
+    
+    <button onclick="add()">ADD</button>
+    <button onclick="sub()">SUB</button>
+    <button onclick="mul()">MUL</button>
+    <button onclick="div()">DIV</button>
+     
+    
+    <label class="res" for="">RESULT </label>
+    <strong id="output"></strong>
+    
+    </div>
+    <script>
+        function add(){
+            let a=document.getElementById("one").value;
+            let b=document.getElementById("two").value;
+            let res=parseInt(a)+parseInt(b);
+            document.getElementById("output").innerHTML=res;
+        }
+        function sub(){
+            let a=document.getElementById("one").value;
+            let b=document.getElementById("two").value;
+            let res=parseInt(a)-parseInt(b);
+            document.getElementById("output").innerHTML=res;
+        }
+        function mul(){
+            let a=document.getElementById("one").value;
+            let b=document.getElementById("two").value;
+            let res=parseInt(a)*parseInt(b);
+            document.getElementById("output").innerHTML=res;
+        }
+        function div(){
+            let a=document.getElementById("one").value;
+            let b=document.getElementById("two").value;
+            let res=parseInt(a)/parseInt(b);
+            document.getElementById("output").innerHTML=res;
+        }
+    </script>
+    
+</body>
+</html>
